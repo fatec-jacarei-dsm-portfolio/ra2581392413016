@@ -27,7 +27,7 @@ Ingresso: 1º Semestre de 2024
 
 🎤 4DSM — 2º Semestre de 2025 - [Vídeo](https://youtu.be/NuNuwA3JI0M?is=ktgU6gKPT2QgHx2z)
 
-🎤 5DSM — [ADICIONAR LINK DO VÍDEO]
+🎤 5DSM — 1º Semestre de 2026 - [ADICIONAR LINK DO VÍDEO]
 
 🎤 6DSM — 2º Semestre de 2026 - [Vídeo](https://youtu.be/ZWphp7eOYwE?is=QeO-1nu4T1E4-J4T)
 
