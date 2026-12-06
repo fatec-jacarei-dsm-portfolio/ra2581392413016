@@ -31,7 +31,7 @@ Minha contribuição: Realizei uma pesquisa detalhada sobre a metodologia SCRUM,
 
 Tecnologias: HTML (65%), JavaScript (20,9%) e CSS (14,1%).
 
-Repositório: GitHub — Hardstop
+Repositório: GitHub — Hardstop 
 
 Vídeo Apresentação do 1DSM: [Vídeo](https://youtu.be/8-p9REymUoM)
 
@@ -81,7 +81,23 @@ Tecnologias: TypeScript (98,8%) e JavaScript (1,2%).
 Repositório: GitHub — SafeTemp
 Vídeo Apresentação do 4DSM: [Vídeo](https://youtu.be/NuNuwA3JI0M?is=ktgU6gKPT2QgHx2z)
 
-🎤 5DSM — 1º Semestre de 2026 - [ADICIONAR LINK DO VÍDEO]
+🎤 5DSM — 1º Semestre de 2026
+
+Projeto: AtletaTrack
+
+Categoria: Acadêmico
+
+Área de atuação: Desenvolvimento Web Full Stack, análise de dados esportivos, inteligência artificial e Machine Learning.
+
+Descrição do projeto: Sistema de análise de desempenho físico de atletas de futebol, com recursos para importação de dados de partidas, comparação de atletas, identificação automática de perfis utilizando K-Means e detecção de quedas de desempenho por meio de Isolation Forest.
+
+Minha contribuição: [Descrever suas atividades individuais no projeto.]
+
+Tecnologias: React, TypeScript, Tailwind CSS, Chart.js, Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL, Redis, AWS S3, Docker, Docker Compose e GitHub Actions.
+
+Repositório: GitHub — AtletaTrack
+
+Vídeo Apresentação do 6DSM: [ADICIONAR LINK DO VÍDEO]
 
 🎤 6DSM — 2º Semestre de 2026
 
