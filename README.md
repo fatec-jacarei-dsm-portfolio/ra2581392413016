@@ -98,6 +98,8 @@ Tecnologias: React, TypeScript, Tailwind CSS, Chart.js, Python, FastAPI, SQLAlch
 Repositório: GitHub — AtletaTrack
 
 Vídeo Apresentação do 6DSM: [VÍDEO] (https://www.youtube.com/watch?v=p-wWVRnUmHM)
+
+
 🎤 6DSM — 2º Semestre de 2026
 
 Projeto: LabConnect
