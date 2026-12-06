@@ -33,7 +33,7 @@ Tecnologias: HTML (65%), JavaScript (20,9%) e CSS (14,1%).
 
 Repositório: GitHub — Hardstop
 
-[Vídeo](https://youtu.be/8-p9REymUoM)
+Vídeo: Apresentação do [Vídeo](https://youtu.be/8-p9REymUoM)
 
 🎤 2DSM — 2º Semestre de 2024 - [Vídeo](https://youtu.be/sWEyWs0NHBc?is=AwwQLxVPUmcv8GYh)
 
