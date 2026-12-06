@@ -19,7 +19,21 @@ Ingresso: 1º Semestre de 2024
 
 ## Vídeos de Apresentação
 
-🎤 1DSM — 1º Semestre de 2024 - [Vídeo](https://youtu.be/8-p9REymUoM)
+🎤 1DSM — 1º Semestre de 2024
+
+Projeto: Hardstop
+
+Categoria: Acadêmico
+
+Área de atuação: Pesquisa sobre metodologia SCRUM, produção de conteúdo didático e desenvolvimento Frontend.
+
+Minha contribuição: Realizei uma pesquisa detalhada sobre a metodologia SCRUM, seus fundamentos, práticas e papéis. Com base nesse estudo, estruturei e redigi os materiais didáticos utilizados no curso, buscando garantir clareza e fidelidade aos conceitos da metodologia. Também participei diretamente da implementação do curso no frontend da aplicação, contribuindo para uma experiência de usuário fluida e agradável. Além disso, apoiei os colegas da equipe, esclarecendo dúvidas, oferecendo sugestões e colaborando com o andamento das tarefas.
+
+Tecnologias: HTML (65%), JavaScript (20,9%) e CSS (14,1%).
+
+Repositório: GitHub — Hardstop
+
+[Vídeo](https://youtu.be/8-p9REymUoM)
 
 🎤 2DSM — 2º Semestre de 2024 - [Vídeo](https://youtu.be/sWEyWs0NHBc?is=AwwQLxVPUmcv8GYh)
 
